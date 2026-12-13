@@ -1,0 +1,23 @@
+# Python & Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & API Keys (NEVER push .env)
+.env
+*.env
+
+# Temporary Runtime Files & Local SQLite Checkpoints
+agentic_ai/temp_uploads/*
+!agentic_ai/temp_uploads/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
